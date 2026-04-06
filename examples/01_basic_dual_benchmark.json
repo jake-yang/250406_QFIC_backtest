@@ -1,0 +1,33 @@
+{
+  "scenario": {
+    "name": "SOXL vs TQQQ and S&P500"
+  },
+  "investment": {
+    "start_date": "2020-01-31",
+    "years": 2,
+    "contribution_amount": 1000,
+    "contribution_frequency": "monthly",
+    "rebalance_mode": "contribution_only"
+  },
+  "strategy": {
+    "id": "soxl_100",
+    "label": "SOXL 100%",
+    "description": "Simple single-ETF strategy for v1.",
+    "type": "fixed_allocation",
+    "assets": [
+      {"ticker": "SOXL", "weight": 1.0}
+    ]
+  },
+  "assumptions": {
+    "inflation_rate": 0.02,
+    "currency": "USD"
+  },
+  "output": {
+    "display_currency": "USD"
+  },
+  "data_source": {
+    "provider": "csv",
+    "path": "../tests/fixtures/prices/sample_prices.csv",
+    "notes": "Deterministic monthly fixture data for local testing."
+  }
+}
